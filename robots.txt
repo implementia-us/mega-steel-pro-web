@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://lombema14-code.github.io/sitemap-index.xml
+Sitemap: https://megasteelpro.com/sitemap-index.xml
